@@ -2,7 +2,7 @@
 //  codingChallengeApp.swift
 //  codingChallenge
 //
-//  Created by Andres Alejandro Rodriguez Oronzor on 10/12/25.
+//  Created by Andres Alejandro Rodriguez Oronzor on 11/12/25.
 //
 
 import SwiftUI
@@ -11,7 +11,7 @@ import SwiftUI
 struct codingChallengeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: ViewModel(playbackManager: PlaybackManager()))
         }
     }
 }
